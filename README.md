@@ -52,16 +52,16 @@ No backend or database is required.
 ## 🚀 How to Run the Project
 
 1. Download or clone the repository
-1. Open the project folder in VS Code
-1. Open `index.html` in any web browser
-1. Type a search query and click **Google Search**
-1. The browser will redirect to real Google search results
+2. Open the project folder in VS Code
+3. Open `index.html` in any web browser
+4. Type a search query and click **Google Search**
+5. The browser will redirect to real Google search results
 
 -----
 
 ## 🌐 Live Demo
 
-[View on GitHub Pages](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME)
+https://ndungupatriciawanjiru-hub0.github.io/google-homepage/
 
 > Replace the link above with your actual GitHub Pages URL after publishing.
 
