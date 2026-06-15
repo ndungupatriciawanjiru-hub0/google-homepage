@@ -63,7 +63,6 @@ No backend or database is required.
 
 https://ndungupatriciawanjiru-hub0.github.io/google-homepage/
 
-> Replace the link above with your actual GitHub Pages URL after publishing.
 
 -----
 
